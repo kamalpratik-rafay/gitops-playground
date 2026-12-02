@@ -46,7 +46,7 @@ spec:
       withOIDC: true
     managedNodeGroups:
     - amiFamily: UbuntuPro2404
-      desiredCapacity: 2
+      desiredCapacity: 3
       disableIMDSv1: false
       disablePodIMDS: false
       ebsOptimized: false
@@ -71,8 +71,8 @@ spec:
         app: infra
         dedicated: "true"
       maxPodsPerNode: 50
-      maxSize: 2
-      minSize: 2
+      maxSize: 3
+      minSize: 3
       name: nr-managed-3
       privateNetworking: true
       spot: false
@@ -94,7 +94,7 @@ spec:
         name: aws-cni
     nodeGroups:
     - amiFamily: Ubuntu2404
-      desiredCapacity: 2
+      desiredCapacity: 3
       disableIMDSv1: false
       disablePodIMDS: false
       ebsOptimized: false
@@ -119,8 +119,8 @@ spec:
         app: infra
         dedicated: "true"
       maxPodsPerNode: 50
-      maxSize: 2
-      minSize: 2
+      maxSize: 3
+      minSize: 3
       name: nr-managed-2
       privateNetworking: true
       version: "1.37"
