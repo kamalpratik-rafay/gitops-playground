@@ -1,0 +1,7 @@
+apiVersion: system.k8smgmt.io/v3
+kind: Project
+metadata:
+  name: kamal-test-project
+spec:
+  driftWebhook:
+    enabled: true
