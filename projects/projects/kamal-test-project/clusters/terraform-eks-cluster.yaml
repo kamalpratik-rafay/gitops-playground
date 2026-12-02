@@ -72,7 +72,7 @@ spec:
         dedicated: "true"
       maxPodsPerNode: 50
       maxSize: 2
-      minSize: 1
+      minSize: 2
       name: nr-managed-1
       privateNetworking: true
       spot: false
@@ -83,7 +83,7 @@ spec:
       volumeThroughput: 125
       volumeType: gp3
     - amiFamily: UbuntuPro2404
-      desiredCapacity: 1
+      desiredCapacity: 2
       disableIMDSv1: false
       disablePodIMDS: false
       ebsOptimized: false
@@ -109,7 +109,7 @@ spec:
         dedicated: "true"
       maxPodsPerNode: 50
       maxSize: 2
-      minSize: 1
+      minSize: 2
       name: nr-managed-3
       privateNetworking: true
       spot: false
@@ -131,7 +131,7 @@ spec:
         name: aws-cni
     nodeGroups:
     - amiFamily: Ubuntu2404
-      desiredCapacity: 1
+      desiredCapacity: 2
       disableIMDSv1: false
       disablePodIMDS: false
       ebsOptimized: false
@@ -157,7 +157,7 @@ spec:
         dedicated: "true"
       maxPodsPerNode: 50
       maxSize: 2
-      minSize: 1
+      minSize: 2
       name: nr-managed-2
       privateNetworking: true
       version: "1.37"
